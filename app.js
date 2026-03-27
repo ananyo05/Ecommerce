@@ -3,6 +3,10 @@ const app=express();
 
 const cookieParser=require('cookie-parser');
 const path=require('path');
+const ownersRouter=require("./routes/ownersRouter");
+const productsRouter=require("./routes/productsRouter");
+const userRouter=require("./routes/userRouter");
+const indexRouter=require("./routes/index");
 
 app.use(express.json())
 app.use(express.urlencoded({extended:true}))
